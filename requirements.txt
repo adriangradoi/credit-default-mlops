@@ -1,0 +1,27 @@
+# Runtime. Exact versions of every package are pinned in uv.lock.
+kedro>=1.0.0
+kedro-datasets[pandas,matplotlib]
+kedro-mlflow>=2.0.2
+mlflow>=3.11.1
+optuna>=4.8.0
+great-expectations>=1.16.1
+hopsworks>=5.0,<5.1
+confluent-kafka>=2.14.0  # required by hopsworks
+scikit-learn>=1.8,<1.9
+scipy
+shap>=0.46
+numpy>=2.0
+pandas>=2.2
+pyarrow>=17
+xlrd>=2.0
+pyyaml
+matplotlib
+evidently>=0.7.21
+prefect>=3.6.27
+fastapi>=0.115
+httpx  # FastAPI test client
+pydantic>=2
+uvicorn>=0.30
+jupyterlab>=4.5.6
+pytest>=8.0
+pytest-cov>=5.0

@@ -1,0 +1,43 @@
+# Data
+data/**
+!data/*/
+!data/*/.gitkeep
+*.xls
+*.parquet
+
+# Models
+*.pkl
+*.joblib
+*.h5
+*.keras
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+mlruns/
+mlartifacts/
+mlflow.db
+.kedro/
+
+# Caches
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Environments and secrets
+.venv/
+.venv*/
+venv/
+env/
+.env
+*Key.txt
+credentials.yml
+
+# System and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
